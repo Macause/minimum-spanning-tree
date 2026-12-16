@@ -1,0 +1,12 @@
+test_invalid_input (test_mst.TestMST.test_invalid_input) ... ok
+test_sample (test_mst.TestMST.test_sample) ... ok
+test_special_cases (test_mst.TestMST.test_special_cases) ... ok
+test_numbers (test_mst.TestMergeSort.test_numbers) ... ok
+test_stability (test_mst.TestMergeSort.test_stability) ... ok
+test_duplicate_weights (test_mst.TestSparseMatrix.test_duplicate_weights) ... ok
+test_nonzero_entries (test_mst.TestSparseMatrix.test_nonzero_entries) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.004s
+
+OK

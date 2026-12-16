@@ -1,0 +1,5 @@
+The graph is disconnected, so no spanning tree exists.
+Minimum spanning forest weight: 7 (2 components)
+Edges (2):
+1 - 2 : 3
+3 - 4 : 4
